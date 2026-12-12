@@ -125,19 +125,19 @@ Anda tidak perlu menginstal bahasa pemrograman apa pun jika hanya ingin mengguna
 
 Agar proses pemrograman BIOS berjalan aman tanpa risiko kehilangan data asli perangkat, ikuti urutan tombol berikut di dalam aplikasi:
 
-1. **🔍 Detect (Deteksi Chip):**
+1. **🔍 Detect:**
    * Klik tombol **Detect** terlebih dahulu.
    * Perhatikan panel **Info Perangkat** di sebelah kiri dan **Log Output** di bagian bawah. Pastikan muncul nama dan kapasitas chip yang sesuai (contoh: `Found Winbond flash chip "W25Q64.V" (8192 kB, SPI)`).
-2. **📖 Read & 💾 Save Buffer (Wajib Backup Data Asli!):**
+2. **📖 Read & 💾 Save Buffer:**
    * Klik tombol **Read** dan tunggu indikator berputar selesai membaca seluruh isi memori chip.
    * Isi data chip akan tampil di panel tengah (**Hex Viewer**).
    * Klik **Save Buffer** dan simpan file cadangan dengan nama seperti `backup_bios_asli.bin` di tempat yang aman. *Jangan pernah melewati tahap backup ini sebelum menulis file baru.*
-3. **🗑 Erase (Hapus Isi Chip — Opsional):**
+3. **🗑 Erase:**
    * Klik **Erase** jika Anda ingin mengosongkan seluruh blok memori chip menjadi `0xFF`. *(Catatan: Tombol Write pada Flashrom secara otomatis juga melakukan proses erase sebelum menulis).*
-4. **✍ Write (Tulis Firmware Baru):**
+4. **✍ Write:**
    * Klik tombol **Write**, lalu pilih file firmware baru (`.bin` atau `.rom`) yang ingin diisikan ke chip.
    * Tunggu hingga proses *Reading -> Erasing and writing -> Verifying* selesai sepenuhnya di panel log tanpa memutus kabel USB.
-5. **✔ Verify (Verifikasi Ulang — Opsional):**
+5. **✔ Verify:**
    * Klik **Verify** dan pilih kembali file firmware yang baru saja ditulis untuk memastikan 100% isi chip identik dengan file sumber.
 
 ---
